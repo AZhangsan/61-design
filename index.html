@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>六一儿童节快乐！</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+    <div id="progress-bar"></div>
+    <button id="mute-btn" class="top-btn">🔊</button>
+    <div id="controls">
+      <button id="btn-left" class="ctrl-btn">&larr;</button>
+      <button id="btn-jump" class="ctrl-btn ctrl-jump">↑</button>
+      <button id="btn-right" class="ctrl-btn">&rarr;</button>
+    </div>
+    <div id="dialog-overlay" class="hidden">
+      <div id="dialog-box">
+        <div id="dialog-icon"></div>
+        <div id="dialog-text"></div>
+        <button id="dialog-close">好的！</button>
+      </div>
+    </div>
+    <div id="start-screen">
+      <div id="start-title">六一儿童节快乐！</div>
+      <div id="start-subtitle">← → 移动 · ↑ 跳跃 · 跳起来收集祝福！</div>
+      <button id="start-btn">开始游戏</button>
+    </div>
+  </div>
+  <script src="js/audio.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/dialog.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
